@@ -87,21 +87,21 @@ University student · Booking a group trip with friends
 
 Context and Role
 
-*Going on a lads holiday with three friends.
-*All four are university students working with a tight budget.
-*Looking at European and Mediterranean destinations.
+* Going on a lads holiday with three friends.
+* All four are university students working with a tight budget.
+* Looking at European and Mediterranean destinations.
 
 Pain Points
 
-*Not keen on layovers, although the group will accept them if needed.
-*Does not want the group to be separated on the flight.
-*Low tolerance for prices creeping up while the group decides.
+* Not keen on layovers, although the group will accept them if needed.
+* Does not want the group to be separated on the flight.
+* Low tolerance for prices creeping up while the group decides.
 
 Goals and Successes
 
-*Easy way to share flight details with the rest of the group.
-*Find genuinely cheap flights without too much hunting.
-*Get refunds or amendments processed without a fight.
+* Easy way to share flight details with the rest of the group.
+* Find genuinely cheap flights without too much hunting.
+* Get refunds or amendments processed without a fight.
 
 Constraints and Non-Goals
 
