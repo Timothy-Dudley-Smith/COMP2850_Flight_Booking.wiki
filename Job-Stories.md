@@ -123,3 +123,7 @@ _**As a flight manager I can open a dashboard with booking activity, popular rou
 
 * Given there's booking data in the system, when I open the analytics page, then I can see total bookings, upcoming flights, and open ticket counts.
 * Given bookings have been made on lots of different routes, when the dashboard loads, then the most popular route is highlighted and the rest are ranked underneath.
+
+
+
+Once we'd written our first pass of user stories we sat down and walked through them against the feature list and personas. A few things shifted as a result. We'd originally put a lot of weight on customer-facing stories, things like search, seat selection, and checkout, since those are the bits a typical user actually touches. But once we lined the stories up against the features the product owner had asked for, it was obvious that the manager side needed a lot more coverage than we'd given it. Freezing accounts, adjusting loyalty points by hand, managing flights, updating bookings, and pulling analytics were all separate features with their own logic.
