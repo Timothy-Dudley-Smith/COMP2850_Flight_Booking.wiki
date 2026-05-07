@@ -2,8 +2,8 @@
 
 
 Present
-*  Michael
-* Mosadek
+*  Mikaeel
+* Musaddak
 * Adnan
 * Tim
 
@@ -81,8 +81,8 @@ The group noted that:
 
 
 Actions Agreed
-• Each of us was asked to create another persona before the meeting.
-Next Meeting : Tuesday, 24 February
-Time: 12:00 PM
+* Each of us was asked to create another persona before the meeting.
+* Next Meeting : Tuesday, 24 February
+* Time: 12:00 PM
 
 We arranged the meeting to prepare for our meeting, with the product owner, Ban later that day.
