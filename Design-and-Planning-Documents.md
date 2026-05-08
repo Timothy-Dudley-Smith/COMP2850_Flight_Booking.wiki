@@ -819,7 +819,10 @@ Seat availability is updated inside database transactions, which helps keep book
 **Diagram**
 
 
-<img width="251" height="150" alt="Bookings" src="https://github.com/user-attachments/assets/3f9af053-adf5-44db-ab66-95cb7f76e573" />
+<img width="155" height="177" alt="Booking" src="https://github.com/user-attachments/assets/37151171-f4ba-449a-83ba-be9a75b2675f" />
+<img width="175" height="93" alt="BookingSeat" src="https://github.com/user-attachments/assets/72046fd3-3ebe-48f0-980f-a8070ef22b73" />
+<img width="226" height="272" alt="BookingService" src="https://github.com/user-attachments/assets/684e60a2-4d04-4395-891d-cb6f4137171e" />
+
 
 
 
@@ -880,7 +883,9 @@ The PassengerInput model helps separate incoming form data from the final Passen
 **Diagram**
 
 
-<img width="287" height="275" alt="Passengers" src="https://github.com/user-attachments/assets/666bfa44-ec8c-4039-a1f0-a0e4ff08fda9" />
+<img width="159" height="166" alt="Passenger" src="https://github.com/user-attachments/assets/af47124f-e432-40a5-9189-eefa87d8d8fd" />
+<img width="182" height="168" alt="PassengerService" src="https://github.com/user-attachments/assets/271abd8e-0555-4a3c-ae3f-8ce3fd8080c6" />
+
 
 
 
@@ -957,8 +962,10 @@ This allows the checkout process to handle both one-way and return bookings whil
 
 
 
+<img width="159" height="152" alt="PriceHold" src="https://github.com/user-attachments/assets/4bcc010b-d50f-4d34-9470-f2eefd43e27c" />
 
-<img width="257" height="223" alt="PriceHolds" src="https://github.com/user-attachments/assets/12c51899-10f9-4372-98fe-56afe5b00838" />
+<img width="170" height="143" alt="PriceHoldService" src="https://github.com/user-attachments/assets/378b3b60-64d1-4b4b-9d6e-3524f729700c" />
+
 
 
 
@@ -1010,7 +1017,9 @@ The loyalty account is stored separately from the user model, which keeps authen
 
 
 
-<img width="275" height="141" alt="LoyaltyAccounts" src="https://github.com/user-attachments/assets/37ead456-a766-4ce0-9b03-40a3660b88ea" />
+<img width="169" height="81" alt="LoyaltyAccount" src="https://github.com/user-attachments/assets/71ca50f0-c66b-410a-aa19-603faa982d27" />
+<img width="169" height="81" alt="LoyaltyAccount" src="https://github.com/user-attachments/assets/2c170486-4e35-43d8-9339-0a2409eed3ba" />
+
 
 
 
@@ -1097,7 +1106,10 @@ Email notification is included so users receive updates when their tickets are r
 
 * Diagram
 
-<img width="338" height="317" alt="SupportTickets" src="https://github.com/user-attachments/assets/1ddb7422-6e55-47d3-8316-18238bd96224" />
+<img width="150" height="200" alt="SupportTicket" src="https://github.com/user-attachments/assets/6bbcd595-2a77-4511-911c-70454c3a562d" />
+<img width="159" height="131" alt="TicketDTOs" src="https://github.com/user-attachments/assets/2c058607-8e96-49fe-9621-820b362d0d2e" />
+<img width="174" height="161" alt="TicketService" src="https://github.com/user-attachments/assets/55cf825a-2815-4251-b085-ecabc8d6428c" />
+
 
 
 
