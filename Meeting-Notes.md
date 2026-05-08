@@ -339,6 +339,8 @@ Present: Adnan, Mikaeel, Musaddak, Tim, Ban (Product Owner)
 
 This meeting was held with Ban to show the current progress of the system before the holidays. We only presented the frontend work and features completed so far, while Ban provided feedback and suggestions for future improvements.
 
+This meeting followed up on the earlier persona and feature discussions from the February meetings.
+
 __Summary__
 
 The group demonstrated the state of the system and explained the work completed so far. One of the main issues discussed was the frontend layout. Ban noted that some of the flight cards were not displaying properly and advised improving the responsiveness and overall presentation of the GUI.
@@ -393,6 +395,8 @@ Present: Adnan, Tim, Mikaeel, Musaddaq
 
 This meeting was called by Adnan because there were concerns that the frontend and backend were still not properly connected together. At this stage, much of the frontend was functioning visually but was not yet using the backend systems fully. The main goal of the meeting was to create a plan for integrating the frontend and backend as quickly as possible, especially with only around a month remaining before submission following the Easter break.
 
+This meeting followed up on Ban’s earlier feedback regarding frontend improvements and system integration.
+
 __Summary__
 
 Frontend Progress
@@ -443,7 +447,7 @@ Everyone agreed this was necessary to keep the project on track.
 
 Present: Adnan , Mikaeel , Musaddak , Tim
 
-Following the concerns raised during the 9 April meeting regarding frontend and backend integration, the whole team spent both 13 April and 14 April working almost continuously on the project.
+Following the concerns raised during the 9 April meeting regarding frontend and backend integration, the whole team spent both 13 April and 14 April working almost continuously on the project. 
 
 The main focus of these sessions was linking the frontend and backend systems together. By this stage, most of the frontend pages and backend functionality already existed separately, so the work mainly involved integrating the two systems properly.
 
@@ -514,7 +518,7 @@ Adnan demonstrated the updated Manage account and frontend progress completed so
 28 April 1:00 PM
 Present: Mikaeel , Musaddak , Tim , Adnan
 
-This meeting focused mainly on implementing return-flight functionality into the booking system, following the discussions from the previous meeting.
+This meeting focused mainly on implementing return-flight functionality into the booking system, following the discussions from the previous meeting. This session focused on completing the return-flight actions assigned during the 23 April meeting
 
 Summary
 
