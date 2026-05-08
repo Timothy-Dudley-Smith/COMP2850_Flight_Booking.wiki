@@ -264,3 +264,167 @@ Booking and reservation logic
 ***
 
 
+17 March 12:00 PM
+
+Present: Adnan, Tim, Mikaeel, Musaddak
+
+This meeting was for everyone to give an update on their assigned tasks. The group also discussed documentation, Git conflicts, backend progress, and preparation for the next meeting with Ban before the easter holidays.
+
+Summary
+
+GUI and Frontend Update (Adnan): 
+
+* Adding a banner image to the homepage
+* Beginning CSS styling
+* Creating early page templates and layout ideas
+
+
+Documentation Discussion:
+
+Adnan raised concerns that the group was falling behind with documentation.
+He encouraged the team to document more than just personas and how everyone needed evidence of development progress throughout the project.
+
+The way they would achieve this is by:
+
+* Archiving older versions of work
+* Taking screenshots during development
+
+Git Conflicts and Development Workflow:
+
+Part of the meeting was spent resolving Git conflicts and fixing issues with commits and merges between backend branches.
+Tim worked with Mikaeel and Musaddak on this.
+
+Development Tools
+Tim recommended using IntelliJ IDEA as the main IDE for the project. The group agreed to use IntelliJ moving forward as the standard development IDE.
+
+
+Meeting with Ban:
+
+The group agreed that another meeting with Ban would be useful before the holidays so progress could be reviewed and feedback provided.
+The meeting with Ban was confirmed for Wednesday, 25 March.
+
+
+Backend and Database Update:
+
+Tim confirmed that most of the database work had been completed.
+Instead of relying on external API-based databases, which could create issues due to API call limits, Tim created a static local database containing:
+Flight data
+Airport data
+Related backend information
+
+
+Mikaeel's Update:
+
+Mikaeel explained that he had been working on:
+* Encryption functionality
+* Notification systems
+* Security-related features
+* Some systems were still incomplete and under development.
+
+Musaddak's Update
+
+* Seat selection logic
+* Seat location handling
+* Booking pricing logic
+
+
+***
+
+***
+
+
+25 March 12:00 PM
+
+Present: Adnan, Mikaeel, Musaddak, Tim, Ban (Product Owner)
+
+This meeting was held with Ban to show the current progress of the system before the holidays. We only presented the frontend work and features completed so far, while Ban provided feedback and suggestions for future improvements.
+
+__Summary__
+
+The group demonstrated the state of the system and explained the work completed so far. One of the main issues discussed was the frontend layout. Ban noted that some of the flight cards were not displaying properly and advised improving the responsiveness and overall presentation of the GUI.
+
+
+Feature Suggestions from Ban
+
+Ban suggested a number of additional features that could improve the functionality of the system.
+
+Manager Features - Ability to:
+* Add and remove flights from an admin page
+* Freeze or ban user accounts
+* Upgrade bookings or apply discounts
+* Create promo codes for groups of users
+* View and visualise booking and user data
+
+User Features - Ability to:
+* View previous flights and booking history
+* Change displayed currency
+
+
+Ban also stressed the importance of:
+
+* Never storing payment information as plain text
+* Proper encryption and secure handling of sensitive data
+* Making the website fully WCAG compliant and accessible
+
+
+Git and Team Coordination
+
+The group agreed on the importance of regularly using commands such as:
+* git fetch
+* git pull
+* This was intended to reduce merge conflicts and ensure everyone’s branches stayed updated.
+
+
+The group also discussed keeping a clearer overview of:
+Outstanding tasks
+Individual responsibilities
+Overall development progress
+
+
+
+
+***
+
+***
+
+**9 April 15:00 PM**
+
+Present: Adnan, Tim, Mikaeel, Musaddaq
+
+This meeting was called by Adnan because there were concerns that the frontend and backend were still not properly connected together. At this stage, much of the frontend was functioning visually but was not yet using the backend systems fully. The main goal of the meeting was to create a plan for integrating the frontend and backend as quickly as possible, especially with only around a month remaining before submission following the Easter break.
+
+__Summary__
+
+Frontend Progress
+
+The frontend flow now included:
+* Landing page
+* Flight search pages
+* Flight results pages
+* Seat selection pages
+* Booking process
+* Booking confirmation page
+* Payment
+
+
+Linking Frontend and Backend:
+
+Most of the meeting focused on discussing how the frontend and backend would be integrated together.
+
+* Topics discussed included:
+* Connecting forms to backend logic
+* Linking booking information to the database
+* Displaying real backend data on the frontend
+* Integrating backend functionality properly into the website
+
+
+The group agreed that backend integration now needed to become the main focus of the project:
+
+The plan was:
+
+Meet more regularly
+Spend longer working sessions together during the week
+Focus mainly on frontend and backend integration
+Everyone agreed this was necessary to keep the project on track.
+
+
