@@ -42,10 +42,8 @@ These allow account-related behaviour to remain within the model rather than bei
 
 **Diagram**
 
-![alt](url)
 
-
-
+<img width="257" height="638" alt="User" src="https://github.com/user-attachments/assets/2754a514-98c3-4660-bdee-a5f2c400b2a1" />
 
 
 
