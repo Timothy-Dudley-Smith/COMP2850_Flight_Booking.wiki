@@ -102,6 +102,7 @@ The ideas of Mikaeel affected role-based permissions and account management feat
 **Diagram**
 
 
+<img width="242" height="348" alt="AuthenticationService" src="https://github.com/user-attachments/assets/cc19f870-2c5d-4e98-a3d6-90addf4d1304" />
 
 
 
@@ -149,6 +150,14 @@ Custom salting
 
 
 Diagram
+
+
+
+<img width="365" height="243" alt="EncryptionService" src="https://github.com/user-attachments/assets/f0e356ac-20e7-4e4d-83d1-b999006301c1" />
+
+
+
+
 
 
 **Payment & PaymentService**
@@ -208,6 +217,8 @@ Only the last four digits are stored.
 
 **Diagram**
 
+<img width="262" height="416" alt="Payment" src="https://github.com/user-attachments/assets/2fcee737-f693-455b-ad79-d8e7b1a26591" />
+<img width="312" height="281" alt="PaymentService" src="https://github.com/user-attachments/assets/8b2aeab4-431b-4502-bb4a-cd6453b6ea98" />
 
 
 
@@ -298,6 +309,7 @@ The process of checkout was based on some project personas.
 **Diagram**
 
 
+<img width="367" height="272" alt="CheckoutService" src="https://github.com/user-attachments/assets/9e3b6e98-294a-4699-9e5a-785efc73e758" />
 
 
 
@@ -388,6 +400,8 @@ Benefits:
 
 **Diagram**
 
+<img width="297" height="401" alt="EmailService" src="https://github.com/user-attachments/assets/e2af7d15-c3e7-420a-afe0-ac28ea05ee84" />
+<img width="496" height="237" alt="TicketPdfService" src="https://github.com/user-attachments/assets/1c6a0f38-ed5b-4dba-8c5c-7d0ba2a9ea00" />
 
 
 
