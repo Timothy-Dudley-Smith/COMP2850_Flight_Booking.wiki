@@ -428,3 +428,154 @@ Focus mainly on frontend and backend integration
 Everyone agreed this was necessary to keep the project on track.
 
 
+
+***
+
+
+
+***
+
+
+
+
+
+13–14 April – Intensive Integration Sessions
+
+Present: Adnan , Mikaeel , Musaddak , Tim
+
+Following the concerns raised during the 9 April meeting regarding frontend and backend integration, the whole team spent both 13 April and 14 April working almost continuously on the project.
+
+The main focus of these sessions was linking the frontend and backend systems together. By this stage, most of the frontend pages and backend functionality already existed separately, so the work mainly involved integrating the two systems properly.
+
+Work completed during these sessions included:
+
+Connecting frontend forms to backend
+Replacing placeholder frontend data with live database data
+Linking booking flows to backend booking logic
+Connecting seat selection to backend seat data
+Integrating account, booking, and manager functionality with the database
+Testing data flow between the frontend and backend systems
+
+The team spent most of both days coding and resolving integration issues together. By the end of these sessions, the majority of the frontend and backend linking had been completed, allowing much more of the system to function using real backend data rather than static placeholders.
+
+
+
+
+
+***
+
+***
+
+
+
+23 April 10:30 PM
+
+Present: Adnan , Tim , Mikaeel , Musaddaq
+
+This meeting was held online and mainly focused on discussing the remaining functionality still to be implemented before submission, particularly return-flight support and backend integration updates.
+
+Summary:
+
+Return Flight Discussion:
+* At this stage, the system only properly supported one-way flights.
+* Flights could be created and managed through the system, but the booking flow itself only handled one-way journeys.
+* The team discussed whether return flights would be implemented due to the limited time remaining before submission.
+* After discussion, the group agreed that return-flight functionality was important enough to include in the final system.
+* The team agreed to meet again on Tuesday, 28 April, to focus specifically on implementing return-flight support.
+
+
+
+During the meeting, team members demonstrated the progress they had made on their individual areas of the system.
+
+Tim’s Update
+
+Tim demonstrated the manager analytics functionality he had been working on. This included analytics and reporting features for managers.
+
+Michael’s Update
+
+Michael demonstrated functionality allowing managers to:
+* Search for users
+* Lock and unlock accounts
+* View user flights
+* View loyalty status information
+
+Musaddak's Update
+
+Musaddak showed some frontend work done to the landing page (Dubai,Lounges,Refund,Entertainment Pages) & also his ticket system.
+
+Adnan’s Update
+
+Adnan demonstrated the updated Manage account and frontend progress completed so far.
+
+
+***
+
+***
+28 April 1:00 PM
+Present: Mikaeel , Musaddak , Tim , Adnan
+
+This meeting focused mainly on implementing return-flight functionality into the booking system, following the discussions from the previous meeting.
+
+Summary
+
+Return Flight Implementation
+
+The group worked together on attempting to implement return-flight support into the system. At this stage, the system had mainly been designed around one-way flights, so adding return-flight functionality required significant changes to both the frontend and backend booking flow.The team quickly realised that the feature was a much larger task than originally expected and would require additional development time beyond the meeting. It was agreed that Mikaeel and Musadek would take primary responsibility for completing the remaining return-flight implementation work after the session.
+
+
+Documentation and Project Write-Up
+
+While return-flight development continued, Adnan focused more heavily on meeting notes and documentation, e.g., organising evidence. 
+
+
+
+
+***
+
+
+***
+
+
+
+5 May 12:00 PM
+
+Present: Mikaeel , Musaddak , Adnan , Tim
+
+This meeting mainly focused on finalising the remaining changes to the project before submission. The group worked on bug fixing, testing, documentation, and ensuring all features were properly integrated.
+
+Summary
+Final System Changes
+The team spent most of the meeting making final improvements and corrections across the system.
+Tim confirmed that the manager analytics functionality had been completed and pushed his latest work to the repository for the rest of the group.
+
+
+
+
+Accessibility and WCAG Work
+Adnan shared the accessibility and WCAG work that had been completed, however, due to Git-related issues, some of the changes were lost and needed to be redone.
+
+
+
+Testing and Bug Fixing
+Tim carried out UX testing and general feature testing across the system.
+As issues and bugs were discovered, Tim passed them onto Mikaeel to resolve.
+This included smaller frontend and backend errors found during testing and integration.
+
+
+Poster Preparation
+Musadek mainly focused on preparing and organising the project poster during this stage of the project.
+
+
+
+
+***
+
+***
+
+
+8 May
+Present: Mikaeel , Musaddak , Adnan , Tim (Teams Call)
+
+This final meeting was held on Microsoft Teams shortly before submission.
+
+The group carried out final checks on the project, confirmed all remaining files and documentation had been uploaded correctly, and discussed the final submission process. The meeting concluded with the team submitting the completed flight booking system project.
