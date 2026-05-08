@@ -2,6 +2,14 @@
 
 
 
+
+
+
+
+
+
+
+
 Initial Wireframes
 
 I started with wireframes before looking at any other airline sites. I've used flight booking sites enough to have an idea of what's needed, and I wanted the structure to come from our personas and user stories.
