@@ -52,17 +52,30 @@ I split this into two steps to make it clear they're separate stages. The verify
 
 I have added stacked full-width cards, one per booking, so that you can see everything at a glance. Return flights are put together with their outbound counterparts, which meet the acceptance criterion. I also added a message if there are no bookings, as mentioned before, you never want to leave the user staring at a blank screen.
 
+<img width="968" height="753" alt="adnan doc Y6" src="https://github.com/user-attachments/assets/904d7551-9694-41d5-8f3a-68093bdc2c3d" />
+
+
 **Find My Booking - Graham (infrequent) ·** "As an infrequent customer I can pull up my booking with just a reference and my surname”.
 
 Just two inputs and a button. I added the "no account needed" line explicitly because Graham gets anxious about being forced to register for things. The error box uses the same red styling as the rest of the site, which makes it feel consistent.
+
+<img width="700" height="537" alt="adnan doc Y7" src="https://github.com/user-attachments/assets/8249461a-dc03-4b4b-81c5-8d9bb97d2639" />
+
 
 **Open a Ticket - Customers needing changes ·** "As a customer who needs to change something, I can open a support ticket”.
 
 Just a booking reference, a subject and a message box. Once submitted, the status row shows OPEN. I kept the page deliberately minimal. The request would then be sent to the manager, who would respond and notify the user. 
 
+<img width="538" height="445" alt="adnan doc Y8" src="https://github.com/user-attachments/assets/e3909c62-bdae-4f52-824d-b34d3d44c954" />
+
+
 **Manage Flights Mikaeel (flight manager) ·** "As a flight manager, I can add new flights and pull cancelled ones off”.
 
 The add flight form sits on top with the schedule list underneath, so there’s a clear split between adding and managing. If a flight already has bookings, the delete is blocked, and a warning appears, which meets the acceptance criterion. The form is laid out in 2 columns because Mikaeel is usually working under time pressure on airport machines, so cramming everything into a single long column would slow him down and make it harder to find things.
+
+
+<img width="610" height="880" alt="adnan doc Y9" src="https://github.com/user-attachments/assets/23ce1df3-ccbb-44b4-b794-7ee74a67655f" />
+
 
 Once the wireframes were complete, I had a clear idea of what each page needed to include and who it was for. The structure and content came straight from the personas and user stories. What the wireframes didn’t cover was the visual side, stuff like typography, spacing, components, and overall feel, which I left out on purpose so it wouldn’t get in the way of the structure first. That's when I started looking at other airline sites for the design side. I went with KLM, Qatar and BA. 
 
@@ -74,9 +87,14 @@ Once the wireframes were complete, I had a clear idea of what each page needed t
 
 KLM was the most influential factor in my final design. When I first opened the site, it didn’t look overly complex. It was simple but worked, which was exactly the balance I wanted.
 
+<img width="602" height="81" alt="adnan doc Y10" src="https://github.com/user-attachments/assets/39c7df8f-1b67-4b9d-99a9-0d3380bcea2b" />
+
+
 
 The bit I like most is the flight results page. Each flight shows the departure time on the left, the arrival on the right, and the three fare options next to it as separate cards. Having the fare cards laid out in the same row makes price comparison instant, saving time, which is what the personas require. You can easily see what business costs vs the economy without clicking through anything.
 The button layout for the price was good from an accessibility standpoint as well. Having the price as proper buttons instead of a dropdown menu makes it easy for keyboard users to tab through and select one, which is key for my personas.
+
+<img width="602" height="49" alt="adnan doc Y11" src="https://github.com/user-attachments/assets/ecf09fa0-e228-400a-8941-fc50869a2b6a" />
 
 
 The navbar was the other thing I liked. Just the four things people go to on an airline site for. The active page has a subtle, small underline that looks good.
@@ -92,9 +110,17 @@ KLM's whole design is white space and limited in colour. I wanted to keep the si
 Qatar Airways was the next considerable influence. KLM gave me the layout ideas; Qatar Airways gave me the styling ideas. In the same way, KLM's site is simple but feels more elegant due to soft corners, subtle shadows, and better use of images, which make the Qatar Airways site feel more premium.
 
 
+<img width="602" height="186" alt="adnan doc Y12" src="https://github.com/user-attachments/assets/8599745b-409e-4e6c-962e-3385e5740ecb" />
+
+
+
 The landing page was the main bit of inspiration I took from them. The banners use real photography, e.g. staff in a hotel lobby. KLM's site is great, but it feels corporate, whereas Qatar feels more like an airline thanks to the photograph banners. I wanted to implement something similar on my own landing page, so I used AI image generation to create something on-brand for us. I gave it our logo and a stock-style image of a staff member checking in a passenger, and asked it to produce a version with our branding. That’s the banner image you see on my landing page for managing accounts now. 
 
 That makes me want to use more AI-generated images on the site. Depending on the backend, I plan to implement this in our loyalty scheme. The idea is to generate a mock AMEX-style loyalty card with our branding, so that when someone signs up, they get an actual visual representation of their card.
+
+
+
+<img width="602" height="167" alt="adnan doc Y13" src="https://github.com/user-attachments/assets/bdcd08d1-c4a0-473d-a5a1-c9d6fcc242b5" />
 
 
 The other main inspiration I took from the Qatar Airways website is the box to search for flights in. The rounded corners, soft shadows, etc., make it look as if it’s lifted above the background. 
@@ -102,6 +128,9 @@ The other main inspiration I took from the Qatar Airways website is the box to s
 Also, the search fights button is obvious and helps the user navigate the site. I took a lot of inspiration from this for my own search box, specifically the rounded corners + shadow combo.
 
 The final airline I used for ideas on how to style the website was British Airways, for the flight results header and the fonts. KLM's website is great for the actual flight cards, but the top of that page feels a bit cluttered.
+
+<img width="1053" height="257" alt="adnan doc Y14" src="https://github.com/user-attachments/assets/9f960308-cbb2-46ca-9315-ac5a1cfd2336" />
+
 
 
 An equivalent BA manages the same area much better. There's a clear "Outbound flight" title at the top, and then the Filter and Sort dropdowns sit on either side with plenty of space around them.
@@ -117,17 +146,27 @@ With the wireframes finished and the visual research done, the next step was tur
 
 The mock-ups don’t include every error state or edge case from the wireframes on purpose. Adding all of those would have taken a long time, and the point of these designs was getting an idea of what I wanted to code rather than documenting every screen.
 
+<img width="572" height="431" alt="Picture15" src="https://github.com/user-attachments/assets/6e9038dd-0f58-4aec-a36d-b2508ee64428" />
+
+
 **Flight Search + Results**
 
 This is the booking page, which contains the details the user put into the search flights box and returns a list of flights matching that search. It directly meets the core search user story. Mark and Liam can enter two airports, a date, and a passenger count, and get a list of relevant flights back, with the sort options above the results. Each result card shows the airline, flight number, departure and arrival times, route, price, seats remaining, and a clear "Select" button on the right.
 
 This was the design I was happiest with from these mock-ups. It follows the KLM-inspired card layout from the research, the right-aligned price decision from the wireframes carries through, and the sorting controls give Liam the comparison ability he needs.
 
+<img width="378" height="283" alt="Picture16" src="https://github.com/user-attachments/assets/0c264e9e-4aa1-47ea-a3d8-f8607fa1a00f" />
+
+
+
 I was not pleased with how this modal came out. The idea was good, i.e. placing all the info a user might want before committing (airline, aircraft, baggage allowance, refund policy, cancellation policy, seat map link). However, when seeing it laid out visually, it’s obvious the page was overloaded. This was confirmed after seeking some 3rd party feedback. They mentioned there’s too much text, the four-quadrant layout is busy, and the user must read across the entire modal before deciding whether to continue.
 
 The bigger issue is that this directly works against Mark, who has a five-minute walk-away rule and explicitly doesn’t want extra steps slowing the booking down. If the flight details page makes him stop and read four blocks of policy text before he can hit "Confirm & Continue", that’s the kind of issue his persona was built to avoid. So, this design is one I’m going to rework.
 
 This is a good example of why building these mock-ups was useful, even where they didn’t work.
+
+<img width="378" height="277" alt="Picture17" src="https://github.com/user-attachments/assets/d8b545ba-9516-4d70-a467-5665fced7e5a" />
+
 
 
 This is the design I made for the register-an-account page. It’s planned to be for when users sign up to our loyalty program. The buttons and inputs are all there, i.e. full name, email, password, confirm password, then create account or switch to log in. Even before the code, we have placed a strong emphasis on security, as shown in the bottom text box. This directly serves Priya’s persona, who won’t sign up to a site if she can’t see what it’s doing with her credentials. We plan to add features such as encryption, hashing, session expiry, and one-time pins throughout our project to ensure we meet all security requirements. 
@@ -149,11 +188,17 @@ With me having created the Canva models serving as a starting reference, I start
 
 **Landing/Home Page  (First Draft)**
 
+<img width="602" height="766" alt="Picture18" src="https://github.com/user-attachments/assets/df244cb1-6ec8-4748-9e27-b114cff81a72" />
+
+
 The landing page had some elements from the Qatar Airways inspiration. The top banner section used an AI-generated image (Gemini) of our own aircraft with the Astraeus branding, similar to what Qatar Airways did, i.e., featuring an image at the top. Underneath that is the search bar from the wireframes (From / To / Date / Passengers / Search), keeping the booking flow accessible from the moment the user lands.
 
 The “Manage Account” also uses an AI image of a staff member checking in a customer with the airline's branding, again created by Gemini.  It definitely gives the website a personal feel. The four “Featured Destinations” have placeholder images because I was unsure what content would go there, and I thought four different itineraries were unnecessary. I was happy with the structure, but the colours didn’t look right. The website felt plain rather than minimal. In the next iteration, I planned to add more colours and content whilst still keeping it minimalist and simple.
 
 **Seat Map (First Draft)**
+
+<img width="572" height="662" alt="Picture19" src="https://github.com/user-attachments/assets/8a6202c3-ad20-4de2-ba31-1a9a27b8b123" />
+
 
 For my first iteration of the seat map design, the grid layout worked well; it looked like a real cabin, had clear row/column labels, and the legend used positions and colour (not colour alone) to encode state. Continue was disabled until a seat was picked, matching the wireframe spec.
 
@@ -164,6 +209,8 @@ Two things need fixing in the next pass:
 * Cabin class isn't identifiable from a seat — a seat in row 2 looked identical to one in row 12, even if one is Business and one is Economy. This can’t be solved with more colour, so cabins would be labelled by section instead.
 
 **Checkout (First Draft)**
+
+<img width="911" height="925" alt="Picture20" src="https://github.com/user-attachments/assets/cc736a4f-6166-482f-9c57-4cda05a8218c" />
 
 
 The checkout page was one of the harder ones to begin designing and I had to go back and look at other examples. The aim was to give users a summary view of everything they’re buying and an easy way to add extras such as baggage, meals, insurance, priority boarding, lounge access, and fast-track security. Priority boarding was kept as an optional extra because it matters to users like Jess (a family with a pram and a young kid) and to anyone who needs extra help, such as wheelchair users.
@@ -199,13 +246,28 @@ When we checked the features the product owner wanted against the existing perso
  
 For the frontend changes, I went back to designing wireframes for the manager-side pages, especially since they were the most complex new pages we were asked to build. The simpler pages (currency dropdown on the search bar, responsiveness changes) didn’t need new wireframes because they were small modifications to existing layouts. The four wireframes I produced are below.
 
+
+
+<img width="862" height="672" alt="Picture21" src="https://github.com/user-attachments/assets/9a5bae51-1b8f-45fe-9455-28a4ee612c15" />
+
+
 **Based on the persona Musaddak (student)** -  "As a student trying to keep costs down, I can use a promo code at checkout"
 
+<img width="355" height="469" alt="Picture22" src="https://github.com/user-attachments/assets/f6bb7b07-7c19-4c42-9fea-645aa44d9ead" />
+
+
 **Based on the persona Mikaeel (flight manager)** · "As a flight manager, I can freeze a customer's account on the spot"
+
 
 This is a manager page, so the layout prioritises speed. Hence, the ability to search by email/name at the top, action buttons at the bottom in different colours, and freeze/unfreeze are designed so that only one is active at a time, depending on the current account status.
 
 The "after freeze →" row at the bottom shows the state change, so the manager gets immediate confirmation that the action worked, satisfying the acceptance criterion that frozen accounts are blocked from holding seats and checking out.
+
+
+
+<img width="1122" height="782" alt="Picture23" src="https://github.com/user-attachments/assets/4e68cef2-20be-424b-a46a-316f4cf3540e" />
+
+
 
 **Based on the persona Mikaeel **· "As a flight manager, I can open a dashboard with booking activity, popular routes, and ticket counts"
 
@@ -214,11 +276,18 @@ The layout follows a clear visual hierarchy. The top row is the three most impor
 I deliberately did not use red or green on the bookings chart. The dashboard is meant to be neutral, so colour shouldn't imply "good" or "bad" performance; it's only there to mark out the data.
 
 
+<img width="1125" height="894" alt="Picture24" src="https://github.com/user-attachments/assets/cfcfaaf2-ff33-425b-8ce7-0610ce81cfa0" />
+
+
+
 **Based on the persona Rachel (rewards collector), Mikaeel** · "As a flight manager, I can add or take points off a customer's loyalty balance by hand"
 
 The layout goes top to bottom in the order you do the task. First, who it's for; then their current state; then the direction of the change; then the amount; then the reason; then confirm. The add and remove buttons are toggle switches, so only one can be active at a time. The current balance is highlighted because it's the most important number on the screen; the manager needs to see it before making any change. The amount field has basic validation: no negative numbers, and you can't remove more points than the user actually has. 
 
 **Manager Flight View (1st Draft)**
+
+<img width="1520" height="588" alt="Picture25" src="https://github.com/user-attachments/assets/f97bb678-df88-437b-bf16-902ce63885f4" />
+
 This is the first draft of the manager-side flight view.
 From a functional perspective, there's now a working table of upcoming flights pulled from the database and an Add Flight form at the top, both serving Mikaeel's user story for adding/removing flights from the schedule.
 
@@ -241,6 +310,9 @@ What needs fixing:
 
 **Manager Edit Bookings (1st Draft)**
 
+<img width="1053" height="393" alt="Picture26" src="https://github.com/user-attachments/assets/7b556cfa-8a9a-4399-ade3-d44512e6d019" />
+
+
 The bookings management page lets managers view all passenger bookings and filter them by booking ID or user ID. 
 
 What's working: 
@@ -260,6 +332,9 @@ The next section presents the final drafts of the completed pages. While these a
 
 **Landing/Home Page  (Final)**
 
+<img width="762" height="1622" alt="Picture27" src="https://github.com/user-attachments/assets/cf15d09c-d508-48e8-8908-d37655082769" />
+
+
 The landing page was improved significantly from the earlier draft. The updated colours made the site look more appealing and interactive compared to the original version. The use of navy and red sections adds contrast and structure, and they are also the colours of the logo. 
 
 The featured destination cards have also been styled. They are now used as information for lounges, destinations, refund policies, and in-flight entertainment.
@@ -270,6 +345,9 @@ Compared to the first draft, this version feels much more distinctive and comple
 
 
 **Seat Map (Final)**
+
+<img width="446" height="549" alt="Picture28" src="https://github.com/user-attachments/assets/dee97671-bd4e-472f-81d7-42e3a0b4306f" />
+
 
 The seat map has also been improved compared to the earlier version. 
 
@@ -283,6 +361,8 @@ Seats temporarily held during another user’s checkout process are also greyed 
 
 **Manager Flight View (Final)**
 
+<img width="602" height="282" alt="Picture29" src="https://github.com/user-attachments/assets/4f84246a-8acf-4302-84d4-1e61540a08f2" />
+
 
 The manager's flight view has been significantly improved from the earlier draft as well. The biggest improvement is the header, which now matches the customer-facing side of the site with the Astraeus branding, Star Alliance logo, and full navigation bar. There is now also a manager navigation section (Flight View, Edit Bookings, Analytics, Accounts, Support), so managers can navigate the system properly without changing the URL. 
 
@@ -293,6 +373,9 @@ The flights table now includes filters for Upcoming, Past, and All flights, fixi
 Although the screenshot cuts part of the table off, the page supports horizontal scrolling, so the action buttons on the right-hand side are still accessible.
 
 *Edit Booking (Final)*
+
+<img width="817" height="1832" alt="Picture30" src="https://github.com/user-attachments/assets/3d4710fa-751d-4ffe-a0b7-24dc770b4715" />
+
 
 The bookings page has been finished compared to the earlier draft. Previously, managers could only view bookings, but they can now edit and delete them, as required by Mikaeel’s user stories.
 
@@ -327,6 +410,10 @@ manager/analytics/analytics.html — Analytics dashboard showing booking trends,
 manager/accounts/accounts.html — Account management page allowing managers to freeze, restore, or delete accounts and manually adjust loyalty points.
 
 manager/support/support.html — Support ticket management system where managers can review, resolve, or reject customer tickets, with email updates sent automatically to users.
+
+
+***
+
 
 **Pilot Accessibility Study and WCAG Audit**
 
