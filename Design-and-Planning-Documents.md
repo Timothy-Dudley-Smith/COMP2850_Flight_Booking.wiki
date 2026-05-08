@@ -1337,6 +1337,10 @@ In case of a successful payment:
 * Graham inspired the design of clear confirmation emails that do not require logging in again.
 * Alex inspired accurate travel communication and booking documents accessible during travel.
 
+**Here is our complete class diagram**
+
+<img width="1280" height="647" alt="complete class diagram ss" src="https://github.com/user-attachments/assets/11ba710b-dd4b-4c94-9036-ef23ae412451" />
+
 
 **Database Design**
 
