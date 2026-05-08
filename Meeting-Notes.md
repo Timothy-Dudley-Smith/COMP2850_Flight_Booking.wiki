@@ -146,4 +146,119 @@ Actions Agreed:
 
 ***
 ***
+26 February 12:00 PM
 
+Present: Adnan, Mikaeel, Tim, Musaddak (online), Ban (Product Owner)
+
+This meeting was held with the product owner, Ban, to show our current ideas, personas, and proposed features for the flight booking system to gather feedback and clarify requirements.
+
+_Summary_
+
+Presentation of Proposed Features
+
+The group presented a range of proposed system features based on the previously created personas.
+
+Features discussed included:
+
+* * Loyalty scheme
+* * Flight itineraries
+* * Interactive seat maps
+* * Booking multiple passengers at once
+* * Instant booking confirmations and receipts
+* * Fast booking workflows
+
+The group explained how each feature linked back to specific personas and user needs.
+
+Persona Links Discussed
+
+Mosadek:
+* Needed seat maps so he could sit with friends when travelling in a group.
+
+Jess:
+* Needed support for booking multiple passengers because she travels with a large family.
+
+Mark:
+* Needed a fast booking process with a target of under five minutes.
+* Needed instant confirmations and receipts.
+* Needed efficient booking management features.
+
+Feedback from Ban
+Ban advised that every feature should link back to a persona and user story. The group agreed to continue developing personas alongside the system features. She gave positive feedback on the work completed so far.
+
+
+The group asked additional questions about the project requirements and expectations.
+
+Topics discussed included:
+
+* * Approximate number of features expected in the final system
+* * Project deadlines and timelines
+* * General development and logistical questions
+* * Future planning and organisation of work
+
+The meeting also involved brainstorming additional ideas that could improve the system.
+
+* Ban suggested several additional features that could strengthen the project.
+
+* * A loyalty and rewards scheme
+* * Promo code functionality for discounts and offers
+
+The group agreed that these would be useful additions to the final system.
+
+
+***
+
+
+***
+
+
+
+10 March 12:00 PM
+
+Present: Tim, Musaddak, Mikaeel, Adnan
+
+This meeting mainly focused on organising the coding side of the project and making sure everyone understood their responsibilities moving into development. The group also discussed how Git would be managed throughout the project.
+
+_Summary_
+
+Gradle 
+* Tim showed the group the Gradle setup work he had completed and how it works for the team.
+
+This included:
+
+* Making branches
+* Pulling Git
+* Fetching from other branches
+* Repository management 
+* Importance of regularly updating branches to reduce merge conflicts later in development.
+
+Michael led the discussion on dividing coding responsibilities between the team members - The group agreed that the aim was to have a functional GUI completed by the end of the first week of coding.
+
+Responsibilities were divided as follows:
+
+Adnan
+
+* Frontend 
+* GUI design and implementation
+
+Tim
+
+* API development
+* Airport and flight databases
+* Backend integration
+* SQL database
+
+Mikaeel
+
+* Manager/admin 
+* Authentication systems
+* Security features
+
+Musaddak
+
+Flight booking 
+Passenger personal details
+Booking and reservation logic
+
+***
+
+***
