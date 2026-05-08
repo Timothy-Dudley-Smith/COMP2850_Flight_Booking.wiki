@@ -1,3 +1,9 @@
+Note: Although the meeting minutes appear under one contributor on the wiki, the notes themselves were not created by a single team member. Meeting discussions, actions, and updates were regularly shared collaboratively through WhatsApp and during meetings throughout the project. One member simply uploaded and organised the final versions on the wiki for consistency and documentation purposes.
+
+***
+
+
+
 **19 February 12:00 PM**
 
 
