@@ -42,9 +42,7 @@ These allow account-related behaviour to remain within the model rather than bei
 
 **Diagram**
 
-
-
-
+![alt](url)
 
 
 
