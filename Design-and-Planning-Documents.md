@@ -475,6 +475,7 @@ Seat availability is updated inside database transactions, which helps keep book
 **Diagram**
 
 
+<img width="251" height="150" alt="Bookings" src="https://github.com/user-attachments/assets/3f9af053-adf5-44db-ab66-95cb7f76e573" />
 
 
 
@@ -535,6 +536,7 @@ The PassengerInput model helps separate incoming form data from the final Passen
 **Diagram**
 
 
+<img width="287" height="275" alt="Passengers" src="https://github.com/user-attachments/assets/666bfa44-ec8c-4039-a1f0-a0e4ff08fda9" />
 
 
 
@@ -612,6 +614,7 @@ This allows the checkout process to handle both one-way and return bookings whil
 
 
 
+<img width="257" height="223" alt="PriceHolds" src="https://github.com/user-attachments/assets/12c51899-10f9-4372-98fe-56afe5b00838" />
 
 
 
@@ -663,6 +666,7 @@ The loyalty account is stored separately from the user model, which keeps authen
 
 
 
+<img width="275" height="141" alt="LoyaltyAccounts" src="https://github.com/user-attachments/assets/37ead456-a766-4ce0-9b03-40a3660b88ea" />
 
 
 
@@ -746,7 +750,11 @@ Email notification is included so users receive updates when their tickets are r
 * Margaret influenced simplification of ticket workflow processes and better customer communication.
 * Rachel influenced fast account-support and handling of loyalty issues.
 * Mikaeel influenced the management ticket handling and booking adjustment process.
+
 * Diagram
+
+<img width="338" height="317" alt="SupportTickets" src="https://github.com/user-attachments/assets/1ddb7422-6e55-47d3-8316-18238bd96224" />
+
 
 
 
@@ -795,6 +803,7 @@ The booking per hour graph was best represented in a graph format rather than a 
 
 
 
+<img width="450" height="458" alt="ManagerAnalytics" src="https://github.com/user-attachments/assets/f96ec63d-0632-48a0-9f9d-3699b10f7c3f" />
 
 
 
@@ -836,6 +845,8 @@ The checkout process is controlled by CheckoutService, which takes care of payme
 
 **Diagram**
 
+<img width="811" height="371" alt="Sequence Diagram" src="https://github.com/user-attachments/assets/06003a2c-ee1b-4082-b240-33a717f42ba0" />
+<img width="287" height="740" alt="Flow" src="https://github.com/user-attachments/assets/32eab2a9-80b9-43b7-8d74-47c418ab1cd6" />
 
 
 
@@ -900,6 +911,9 @@ Therefore, the database has been divided into the following categories based on 
 * Checkout, Payments, and Loyalty Database: includes holds, payments, loyalty and promotions.
 * Support and Management Communications Database: includes support tickets and management emails.
 
+<img width="701" height="966" alt="Database Diagram 1" src="https://github.com/user-attachments/assets/69355f91-3800-4b42-a3c3-89e9c4183556" />
+
+
 
 **Diagram 1: Core Flight & Booking Database**
 
@@ -958,6 +972,7 @@ Diagram 2 illustrates this.
 
 
 
+<img width="1053" height="746" alt="Database Diagram 2" src="https://github.com/user-attachments/assets/2146ae56-483b-49d6-ac89-e8fa27cfd9f7" />
 
 
 
@@ -1056,6 +1071,10 @@ Once the booking has been made, users may wish to:
 * inquire about the booking
 For this purpose, the system provides a different set of tables for support tickets, ticket history, and manager-to-customer communication.
 This feature is illustrated in Diagram 3.
+
+
+<img width="711" height="962" alt="Database Diagram 3" src="https://github.com/user-attachments/assets/35fa7a21-b197-4534-a76f-7aa0926e64e4" />
+
 
 **Diagram 3: Manager Support & Communication Database**
 
