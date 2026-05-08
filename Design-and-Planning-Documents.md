@@ -5,6 +5,7 @@ This section contains the backend planning, database design, and system diagrams
 **Backend Design & Architecture**
 
 **User Account Model**
+
 Relevant files: User.kt, UserTable.kt
 
 
