@@ -1018,7 +1018,8 @@ The loyalty account is stored separately from the user model, which keeps authen
 
 
 <img width="169" height="81" alt="LoyaltyAccount" src="https://github.com/user-attachments/assets/71ca50f0-c66b-410a-aa19-603faa982d27" />
-<img width="169" height="81" alt="LoyaltyAccount" src="https://github.com/user-attachments/assets/2c170486-4e35-43d8-9339-0a2409eed3ba" />
+<img width="176" height="163" alt="LoyaltyService" src="https://github.com/user-attachments/assets/6a6a9469-33fa-460e-9fc0-cdd0e563b993" />
+
 
 
 
